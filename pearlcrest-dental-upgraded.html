@@ -1,0 +1,1880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PearlCrest Dental | Austin's Trusted Family & Cosmetic Dentist Since 2006</title>
+<meta name="description" content="PearlCrest Dental has served Austin, TX families since 2006. Board-licensed DDS/DMD dentists. Delta Dental, Cigna, Aetna, MetLife accepted. Same-day emergency care. Call (512) 890-1234.">
+<meta name="keywords" content="dentist Austin TX, cosmetic dentist Austin, dental implants Austin, Invisalign Austin, emergency dentist Austin, family dentist South Congress, PearlCrest Dental">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #08152a;
+  --navy-mid: #0f2040;
+  --blue-deep: #163567;
+  --blue: #1e5ba8;
+  --blue-light: #3474c0;
+  --blue-pale: #e6eff9;
+  --sky: #eef5fc;
+  --sky-pale: #f6f9fd;
+  --cream: #faf8f5;
+  --warm-white: #fffefb;
+  --gold: #b8903a;
+  --gold-light: #d4ad62;
+  --gold-pale: #f7f0df;
+  --white: #ffffff;
+  --text-dark: #0c1a2e;
+  --text-mid: #2a3d58;
+  --text-muted: #5a6e88;
+  --text-light: #8fa3bc;
+  --border: rgba(30, 91, 168, 0.10);
+  --border-mid: rgba(30, 91, 168, 0.18);
+  --success: #1a7a4a;
+  --success-bg: #eaf5ef;
+  --shadow-xs: 0 1px 4px rgba(8,21,42,0.06);
+  --shadow-sm: 0 2px 14px rgba(8,21,42,0.07);
+  --shadow-md: 0 6px 28px rgba(8,21,42,0.10);
+  --shadow-lg: 0 16px 56px rgba(8,21,42,0.13);
+  --shadow-xl: 0 28px 80px rgba(8,21,42,0.16);
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 36px;
+  --r-pill: 100px;
+  --ff-serif: 'Playfair Display', Georgia, serif;
+  --ff-sans: 'Jost', system-ui, sans-serif;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--ff-sans);
+  background: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── SCROLL REVEALS ── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.65s var(--ease), transform 0.65s var(--ease); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+
+/* ── TYPOGRAPHY ── */
+h1, h2, h3, h4 { font-family: var(--ff-serif); line-height: 1.18; font-weight: 600; }
+h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.9rem, 3.2vw, 2.75rem); letter-spacing: -0.015em; }
+h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); }
+h4 { font-size: 1.05rem; font-family: var(--ff-sans); font-weight: 600; }
+p { color: var(--text-muted); line-height: 1.8; }
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ff-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 1rem;
+}
+.section-eyebrow::before {
+  content: '';
+  display: block;
+  width: 24px; height: 1.5px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--blue); color: var(--white);
+  font-family: var(--ff-sans); font-size: 14px; font-weight: 600; letter-spacing: 0.05em;
+  padding: 15px 30px; border-radius: var(--r-pill); border: none; cursor: pointer;
+  transition: var(--transition); text-decoration: none; white-space: nowrap;
+}
+.btn-primary:hover { background: var(--blue-deep); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(30,91,168,0.38); }
+.btn-primary svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+.btn-outline-white {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent; color: var(--white);
+  font-family: var(--ff-sans); font-size: 14px; font-weight: 500;
+  padding: 14px 28px; border-radius: var(--r-pill); border: 1.5px solid rgba(255,255,255,0.4);
+  cursor: pointer; transition: var(--transition); text-decoration: none;
+}
+.btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.75); }
+.btn-outline-white svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+.btn-call {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: transparent; color: var(--white);
+  font-family: var(--ff-sans); font-size: 14px; font-weight: 500;
+  padding: 14px 26px; border-radius: var(--r-pill);
+  border: 1.5px solid rgba(255,255,255,0.3); cursor: pointer;
+  transition: var(--transition); text-decoration: none;
+}
+.btn-call:hover { background: rgba(255,255,255,0.12); }
+.btn-call svg { width: 14px; height: 14px; }
+
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent; color: var(--blue);
+  font-family: var(--ff-sans); font-size: 13px; font-weight: 600;
+  padding: 11px 22px; border-radius: var(--r-pill); border: 1.5px solid var(--border-mid);
+  cursor: pointer; transition: var(--transition); text-decoration: none;
+}
+.btn-ghost:hover { background: var(--sky); border-color: var(--blue); }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 0 5%; height: 74px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+nav.scrolled {
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 1px 0 var(--border), var(--shadow-sm);
+}
+nav.scrolled .nav-link { color: var(--text-mid); }
+nav.scrolled .nav-link:hover { color: var(--blue); background: var(--sky); }
+nav.scrolled .logo-wordmark { color: var(--navy); }
+nav.scrolled .logo-icon-bg { background: var(--blue); }
+nav.scrolled .logo-icon-bg svg path { fill: white; }
+nav.scrolled .nav-book { background: var(--blue); color: var(--white); }
+
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon-bg {
+  width: 34px; height: 34px; background: var(--white); border-radius: 9px;
+  display: flex; align-items: center; justify-content: center; transition: var(--transition);
+}
+.logo-icon-bg svg { width: 18px; height: 18px; }
+.logo-icon-bg svg path { fill: var(--blue); transition: var(--transition); }
+.logo-wordmark {
+  font-family: var(--ff-serif); font-size: 1.25rem; font-weight: 600;
+  color: var(--white); letter-spacing: -0.01em; transition: var(--transition);
+}
+.logo-wordmark em { font-style: normal; color: var(--gold-light); }
+
+.nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+.nav-link {
+  font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.85);
+  text-decoration: none; padding: 7px 13px; border-radius: 8px; transition: var(--transition);
+}
+.nav-link:hover { color: var(--white); background: rgba(255,255,255,0.1); }
+.nav-book {
+  font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--navy); background: var(--white);
+  padding: 9px 22px; border-radius: var(--r-pill);
+  text-decoration: none; transition: var(--transition); margin-left: 10px;
+}
+.nav-book:hover { background: var(--gold-pale); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,0.13); }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; background: none; border: none; }
+.hamburger span { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 2px; transition: var(--transition); }
+nav.scrolled .hamburger span { background: var(--navy); }
+
+.mobile-nav {
+  display: none; position: fixed; inset: 0; background: var(--navy); z-index: 99;
+  flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav-item {
+  font-family: var(--ff-serif); font-size: 2rem; color: var(--white);
+  text-decoration: none; font-weight: 500; transition: var(--transition); padding: 8px 0;
+}
+.mobile-nav-item:hover { color: var(--gold-light); }
+.mobile-close {
+  position: absolute; top: 22px; right: 22px; background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15); border-radius: 8px;
+  width: 40px; height: 40px; cursor: pointer; color: var(--white);
+  font-size: 18px; display: flex; align-items: center; justify-content: center;
+}
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(155deg, #08152a 0%, #0f2040 35%, #163567 65%, #1e5ba8 100%);
+  display: grid; grid-template-columns: 1.05fr 0.95fr;
+  align-items: center; padding: 110px 5% 70px; gap: 60px;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 65% 70% at 85% 45%, rgba(52,116,192,0.22) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-mesh {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0.03;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.7) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.7) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hero-content { position: relative; z-index: 2; }
+
+/* Credential strip above hero heading */
+.hero-credential-strip {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 1.6rem; flex-wrap: wrap;
+}
+.cred-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+  border-radius: var(--r-pill); padding: 6px 13px;
+  font-size: 11.5px; font-weight: 500; color: rgba(255,255,255,0.82); letter-spacing: 0.02em;
+  backdrop-filter: blur(8px);
+}
+.cred-dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+
+.hero h1 { color: var(--white); margin-bottom: 1.4rem; font-weight: 700; }
+.hero h1 .accent { color: var(--gold-light); font-style: italic; display: block; }
+
+.hero-lead {
+  font-size: 1.05rem; color: rgba(255,255,255,0.68); max-width: 480px;
+  margin-bottom: 2.4rem; line-height: 1.85;
+}
+
+.hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 3rem; }
+
+/* Emergency banner */
+.hero-emergency {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: rgba(184, 144, 58, 0.15); border: 1px solid rgba(184,144,58,0.3);
+  border-radius: var(--r-pill); padding: 8px 18px;
+  font-size: 12.5px; font-weight: 500; color: var(--gold-light); margin-bottom: 1.6rem;
+}
+.emergency-dot {
+  width: 7px; height: 7px; background: var(--gold); border-radius: 50%;
+  animation: blink 1.8s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(0.7)} }
+
+.hero-stats {
+  display: flex; gap: 36px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.8rem;
+}
+.stat-val {
+  font-family: var(--ff-serif); font-size: 1.9rem; font-weight: 700;
+  color: var(--white); line-height: 1; margin-bottom: 4px;
+}
+.stat-val sup { font-size: 0.95rem; color: var(--gold-light); vertical-align: super; }
+.stat-label { font-size: 11.5px; color: rgba(255,255,255,0.45); letter-spacing: 0.03em; }
+
+/* Hero visual side */
+.hero-visual { position: relative; z-index: 2; display: flex; justify-content: center; }
+.hero-card-wrap { position: relative; width: 100%; max-width: 410px; }
+
+.hero-photo-card {
+  background: rgba(255,255,255,0.06); backdrop-filter: blur(28px);
+  border: 1px solid rgba(255,255,255,0.13); border-radius: var(--r-xl); padding: 28px;
+  position: relative; z-index: 2;
+}
+
+/* Photo placeholder — professional photography direction */
+.photo-placeholder {
+  width: 100%; height: 260px; border-radius: var(--r-lg);
+  background: linear-gradient(145deg, rgba(30,91,168,0.25) 0%, rgba(22,53,103,0.5) 100%);
+  position: relative; overflow: hidden; margin-bottom: 18px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border: 1.5px dashed rgba(255,255,255,0.2);
+}
+.photo-placeholder-label {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; padding: 20px;
+}
+.photo-placeholder-icon {
+  width: 56px; height: 56px; background: rgba(255,255,255,0.1);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  margin-bottom: 12px;
+}
+.photo-placeholder-icon svg { width: 28px; height: 28px; stroke: rgba(255,255,255,0.6); }
+.photo-dir-title { font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.7); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.1em; }
+.photo-dir-desc { font-size: 11px; color: rgba(255,255,255,0.45); line-height: 1.5; max-width: 240px; }
+
+.doctor-id-strip {
+  background: var(--white); border-radius: var(--r-md); padding: 13px 16px;
+  display: flex; align-items: center; gap: 12px; box-shadow: var(--shadow-md);
+  margin-top: 16px;
+}
+.doc-monogram {
+  width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--blue), var(--blue-deep));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--ff-serif); font-size: 1rem; color: var(--white); font-weight: 600;
+}
+.doc-name { font-size: 13px; font-weight: 600; color: var(--navy); line-height: 1.2; }
+.doc-cred { font-size: 11px; color: var(--text-muted); }
+.lic-badge {
+  margin-left: auto; background: var(--success-bg); color: var(--success);
+  font-size: 10px; font-weight: 700; padding: 4px 9px; border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* Floating badges */
+.float-badge {
+  position: absolute; background: var(--white); border-radius: var(--r-md);
+  padding: 11px 15px; box-shadow: var(--shadow-lg); border: 1px solid var(--border);
+  z-index: 3;
+}
+.fb-rating {
+  top: -16px; right: -22px;
+  animation: floatY 3.2s ease-in-out infinite;
+}
+.fb-shield {
+  bottom: 70px; left: -22px;
+  animation: floatY 3.8s ease-in-out infinite reverse;
+}
+@keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-9px)} }
+.stars-inline { display: flex; gap: 2px; margin-bottom: 3px; }
+.stars-inline span { color: #f59e0b; font-size: 11px; }
+.fb-score { font-size: 12px; font-weight: 700; color: var(--text-dark); }
+.fb-source { font-size: 10px; color: var(--text-muted); }
+.shield-icon { font-size: 18px; margin-bottom: 3px; }
+.shield-title { font-size: 11.5px; font-weight: 700; color: var(--text-dark); }
+.shield-sub { font-size: 10px; color: var(--text-muted); }
+
+/* Slot card */
+.slot-card {
+  background: var(--white); border-radius: var(--r-md); padding: 18px 20px;
+  box-shadow: var(--shadow-xl); margin-top: 14px;
+}
+.slot-header {
+  font-size: 12px; font-weight: 600; color: var(--text-dark);
+  margin-bottom: 12px; display: flex; align-items: center; gap: 7px;
+}
+.slot-header::before { content:''; width:8px;height:8px;background:var(--gold);border-radius:50%; }
+.slots-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 7px; margin-bottom: 12px; }
+.slot-btn {
+  background: var(--sky-pale); border: 1.5px solid var(--border);
+  border-radius: 8px; padding: 8px 5px; text-align: center;
+  font-size: 11px; font-weight: 500; color: var(--text-mid);
+  cursor: pointer; transition: var(--transition);
+}
+.slot-btn:hover, .slot-btn.active {
+  background: var(--blue); border-color: var(--blue); color: var(--white);
+}
+.slot-day { font-size: 9.5px; color: var(--text-light); margin-bottom: 2px; }
+.slot-btn.active .slot-day { color: rgba(255,255,255,0.65); }
+
+/* ── TRUST PROOF BAR ── */
+.proof-bar { background: var(--white); border-bottom: 1px solid var(--border); }
+.proof-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: flex; align-items: stretch;
+}
+.proof-item {
+  flex: 1; display: flex; align-items: center; gap: 13px;
+  padding: 20px 26px; border-right: 1px solid var(--border);
+}
+.proof-item:last-child { border-right: none; }
+.proof-icon {
+  width: 40px; height: 40px; background: var(--sky); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.proof-icon svg { width: 19px; height: 19px; stroke: var(--blue); }
+.proof-title { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 2px; line-height: 1.3; }
+.proof-desc { font-size: 11px; color: var(--text-muted); line-height: 1.4; }
+
+/* ── LAYOUT UTILITY ── */
+section { padding: 96px 5%; }
+.container { max-width: 1160px; margin: 0 auto; }
+.section-hd { margin-bottom: 58px; }
+.section-hd.center { text-align: center; max-width: 620px; margin-left: auto; margin-right: auto; }
+.section-hd.center .section-eyebrow { justify-content: center; }
+.section-hd h2 { color: var(--navy); margin-bottom: 0.9rem; }
+.section-hd p { font-size: 1rem; color: var(--text-muted); max-width: 520px; }
+.section-hd.center p { margin-left: auto; margin-right: auto; }
+
+/* ── SERVICES ── */
+.services-section { background: var(--cream); }
+.services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+
+.service-card {
+  background: var(--white); border-radius: var(--r-lg); padding: 34px 30px;
+  border: 1px solid var(--border); transition: var(--transition);
+  position: relative; overflow: hidden; cursor: default;
+}
+.service-card::before {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--blue-light));
+  transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease);
+}
+.service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: rgba(30,91,168,0.18); }
+.service-card:hover::before { transform: scaleX(1); }
+
+.service-tag {
+  position: absolute; top: 18px; right: 18px;
+  background: var(--gold); color: var(--white);
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 20px;
+}
+.service-icon-wrap {
+  width: 52px; height: 52px; background: var(--sky); border-radius: 13px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 22px; transition: var(--transition);
+}
+.service-card:hover .service-icon-wrap { background: var(--blue); }
+.service-icon-wrap svg { width: 24px; height: 24px; stroke: var(--blue); transition: var(--transition); }
+.service-card:hover .service-icon-wrap svg { stroke: var(--white); }
+
+.service-card h3 { font-size: 1.2rem; color: var(--navy); margin-bottom: 10px; }
+.service-card p { font-size: 13.5px; color: var(--text-muted); margin-bottom: 8px; line-height: 1.75; }
+.service-reassurance { font-size: 12.5px; color: var(--success); font-weight: 500; margin-bottom: 20px; }
+.service-cta {
+  font-size: 13px; font-weight: 600; color: var(--blue); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 5px; transition: var(--transition);
+}
+.service-cta svg { width: 13px; height: 13px; transition: var(--transition); }
+.service-cta:hover { gap: 9px; }
+
+/* ── SAFETY & CREDIBILITY ── */
+.credibility-section { background: var(--navy); position: relative; overflow: hidden; }
+.credibility-section::after {
+  content: ''; position: absolute; top: -120px; right: -80px;
+  width: 460px; height: 460px;
+  background: radial-gradient(circle, rgba(30,91,168,0.28) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cred-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+
+.cred-features { display: grid; gap: 18px; }
+.cred-feature {
+  display: flex; gap: 16px; align-items: flex-start;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--r-md); padding: 20px 22px; transition: var(--transition);
+}
+.cred-feature:hover { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.14); }
+.cred-feat-icon {
+  width: 42px; height: 42px; background: rgba(30,91,168,0.35);
+  border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.cred-feat-icon svg { width: 20px; height: 20px; stroke: var(--blue-light); }
+.cred-feature h4 { color: var(--white); margin-bottom: 4px; font-weight: 600; }
+.cred-feature p { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.65; }
+
+.cred-right { display: flex; flex-direction: column; gap: 14px; position: relative; z-index: 1; }
+.cred-stat-card {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--r-lg); padding: 26px; text-align: center;
+  backdrop-filter: blur(8px);
+}
+.cred-stat-num {
+  font-family: var(--ff-serif); font-size: 3rem; font-weight: 700;
+  color: var(--white); line-height: 1; margin-bottom: 5px;
+}
+.cred-stat-num sup { font-size: 1.1rem; color: var(--gold-light); vertical-align: super; }
+.cred-stat-label { font-size: 12.5px; color: rgba(255,255,255,0.5); }
+.cred-badges-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cred-badge {
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09);
+  border-radius: var(--r-md); padding: 16px; display: flex; align-items: center; gap: 10px;
+}
+.badge-icon-circle {
+  width: 34px; height: 34px; background: rgba(184,144,58,0.18);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.badge-icon-circle svg { width: 17px; height: 17px; stroke: var(--gold-light); }
+.badge-text { font-size: 11.5px; font-weight: 600; color: rgba(255,255,255,0.8); line-height: 1.2; }
+.badge-sub { font-size: 10px; color: rgba(255,255,255,0.38); margin-top: 2px; }
+
+/* ── RESULTS / BEFORE-AFTER ── */
+.results-section { background: var(--sky-pale); }
+.results-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.ba-card {
+  background: var(--white); border-radius: var(--r-lg); overflow: hidden;
+  border: 1px solid var(--border); box-shadow: var(--shadow-xs); transition: var(--transition);
+}
+.ba-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.ba-visual { height: 200px; display: grid; grid-template-columns: 1fr 1fr; position: relative; }
+.ba-before-pane, .ba-after-pane {
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--ff-serif); font-size: 2rem; font-weight: 500;
+  position: relative;
+}
+.ba-before-pane { background: linear-gradient(135deg, #f0e8d8, #e0d0b8); color: #7a6a4a; }
+.ba-after-pane { background: linear-gradient(135deg, #dcedf9, #c4def5); color: var(--blue-deep); }
+.ba-pin {
+  position: absolute; top: 9px; left: 9px;
+  font-family: var(--ff-sans); font-size: 9px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  background: rgba(255,255,255,0.88); padding: 3px 8px; border-radius: 20px; color: var(--text-mid);
+}
+.ba-divider-line {
+  position: absolute; top: 0; left: 50%; bottom: 0; width: 2px; background: var(--white); z-index: 2;
+}
+.ba-info-row { padding: 18px 20px; }
+.ba-treatment { font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+.ba-meta { font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 5px; }
+
+/* ── TESTIMONIALS ── */
+.testimonials-section { background: var(--white); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.review-card {
+  background: var(--sky-pale); border: 1px solid var(--border); border-radius: var(--r-lg);
+  padding: 28px 26px; transition: var(--transition); position: relative;
+}
+.review-card:hover { background: var(--white); box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.review-quotemark {
+  position: absolute; top: 18px; right: 22px;
+  font-family: var(--ff-serif); font-size: 4.5rem; color: var(--blue); opacity: 0.07;
+  line-height: 1; font-weight: 700;
+}
+.review-stars { display: flex; gap: 3px; margin-bottom: 14px; }
+.review-stars span { color: #f59e0b; font-size: 13px; }
+.review-text {
+  font-family: var(--ff-serif); font-size: 1rem; font-style: italic;
+  color: var(--text-mid); line-height: 1.85; margin-bottom: 20px;
+}
+.reviewer { display: flex; align-items: center; gap: 11px; }
+.reviewer-mono {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--ff-serif); font-size: 0.95rem; font-weight: 600; color: var(--white); flex-shrink: 0;
+}
+.reviewer-name { font-size: 13px; font-weight: 600; color: var(--text-dark); }
+.reviewer-detail { font-size: 11px; color: var(--text-muted); line-height: 1.4; }
+.review-platform-label {
+  margin-left: auto; font-size: 10px; font-weight: 600;
+  color: var(--text-light); letter-spacing: 0.05em;
+}
+
+.reviews-aggregate {
+  display: flex; align-items: center; justify-content: center; gap: 40px;
+  margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.aggregate-item { display: flex; align-items: center; gap: 11px; font-size: 13px; color: var(--text-muted); }
+.aggregate-platform { font-weight: 700; font-size: 15px; }
+.aggregate-score { font-size: 1.1rem; font-weight: 700; color: var(--text-dark); }
+
+/* ── INSURANCE ── */
+.insurance-section { background: var(--gold-pale); }
+.insurance-inner {
+  max-width: 860px; margin: 0 auto; text-align: center;
+}
+.insurance-inner h2 { color: var(--navy); margin-bottom: 1rem; }
+.insurance-inner > p { margin-bottom: 2.4rem; max-width: 560px; margin-left: auto; margin-right: auto; }
+.insurance-logos-row {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 1.8rem;
+}
+.ins-logo {
+  background: var(--white); border: 1.5px solid rgba(184,144,58,0.2);
+  border-radius: var(--r-sm); padding: 12px 22px;
+  font-size: 13px; font-weight: 600; color: var(--navy);
+  box-shadow: var(--shadow-xs); letter-spacing: 0.02em;
+}
+.insurance-verify {
+  background: var(--white); border: 1px solid rgba(184,144,58,0.25);
+  border-radius: var(--r-md); padding: 18px 28px; display: inline-block;
+  font-size: 14px; color: var(--text-mid); line-height: 1.7;
+}
+.insurance-verify strong { color: var(--navy); }
+.insurance-verify a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.insurance-verify a:hover { text-decoration: underline; }
+
+/* ── PRICING ── */
+.pricing-section { background: var(--cream); }
+.pricing-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.pricing-card {
+  background: var(--white); border-radius: var(--r-lg); padding: 30px 28px;
+  border: 1px solid var(--border); transition: var(--transition);
+}
+.pricing-card.featured {
+  background: var(--blue); border-color: var(--blue);
+  transform: scale(1.02);
+  box-shadow: var(--shadow-lg);
+}
+.pricing-card:not(.featured):hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+.pricing-service { font-size: 13px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
+.pricing-card.featured .pricing-service { color: rgba(255,255,255,0.65); }
+.pricing-from { font-size: 11px; color: var(--text-light); margin-bottom: 4px; }
+.pricing-card.featured .pricing-from { color: rgba(255,255,255,0.5); }
+.pricing-amount {
+  font-family: var(--ff-serif); font-size: 2.4rem; font-weight: 700;
+  color: var(--navy); line-height: 1; margin-bottom: 6px;
+}
+.pricing-card.featured .pricing-amount { color: var(--white); }
+.pricing-amount span { font-size: 1.1rem; vertical-align: top; margin-top: 8px; display: inline-block; }
+.pricing-note { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; line-height: 1.6; }
+.pricing-card.featured .pricing-note { color: rgba(255,255,255,0.6); }
+.pricing-cta {
+  font-size: 13px; font-weight: 600; color: var(--blue); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 5px; transition: var(--transition);
+}
+.pricing-card.featured .pricing-cta { color: var(--gold-light); }
+.pricing-cta:hover { gap: 9px; }
+.pricing-disclaimer {
+  text-align: center; margin-top: 32px;
+  font-size: 12px; color: var(--text-muted); line-height: 1.7;
+}
+
+/* ── BOOKING ── */
+.booking-section {
+  background: linear-gradient(155deg, var(--sky-pale) 0%, var(--sky) 100%);
+  position: relative; overflow: hidden;
+}
+.booking-section::before {
+  content: ''; position: absolute; top: -80px; right: -60px;
+  width: 380px; height: 380px;
+  background: radial-gradient(circle, rgba(30,91,168,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.booking-layout { display: grid; grid-template-columns: 1fr 1.35fr; gap: 56px; align-items: start; }
+
+.booking-urgency {
+  display: inline-flex; align-items: center; gap: 9px;
+  background: rgba(26,122,74,0.1); border: 1px solid rgba(26,122,74,0.25);
+  border-radius: var(--r-pill); padding: 7px 16px;
+  font-size: 12.5px; font-weight: 600; color: var(--success); margin-bottom: 1.4rem;
+}
+.booking-info h2 { color: var(--navy); margin-bottom: 1rem; }
+.booking-info > p { color: var(--text-muted); margin-bottom: 2rem; font-size: 0.98rem; }
+.booking-perks { display: grid; gap: 12px; margin-bottom: 2rem; }
+.booking-perk {
+  display: flex; align-items: flex-start; gap: 11px;
+  font-size: 14px; color: var(--text-mid); font-weight: 400; line-height: 1.5;
+}
+.perk-check-circle {
+  width: 20px; height: 20px; background: var(--blue); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;
+}
+.perk-check-circle svg { width: 10px; height: 10px; stroke: var(--white); }
+
+.location-block {
+  background: var(--white); border-radius: var(--r-md); padding: 20px 22px;
+  border: 1px solid var(--border); line-height: 1.8;
+}
+.location-block-title {
+  font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-muted); margin-bottom: 10px;
+}
+.location-row { display: flex; align-items: flex-start; gap: 9px; font-size: 13.5px; color: var(--text-mid); margin-bottom: 8px; }
+.location-row svg { width: 14px; height: 14px; stroke: var(--blue); margin-top: 3px; flex-shrink: 0; }
+.hours-grid { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 13px; color: var(--text-mid); margin: 10px 0; }
+.hours-grid .day { font-weight: 500; color: var(--text-dark); }
+
+/* Mobile click-to-call */
+.mobile-call-btn {
+  display: none; width: 100%; align-items: center; justify-content: center; gap: 10px;
+  background: var(--blue); color: var(--white);
+  font-family: var(--ff-sans); font-size: 15px; font-weight: 600;
+  padding: 16px; border-radius: var(--r-md); text-decoration: none;
+  margin-bottom: 14px; transition: var(--transition);
+}
+.mobile-call-btn:hover { background: var(--blue-deep); }
+
+.form-card {
+  background: var(--white); border-radius: var(--r-xl); padding: 40px 36px;
+  box-shadow: var(--shadow-xl); border: 1px solid var(--border);
+}
+.form-card-title { font-family: var(--ff-serif); font-size: 1.55rem; color: var(--navy); margin-bottom: 4px; font-weight: 600; }
+.form-card-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 24px; }
+
+.form-group { margin-bottom: 13px; }
+.form-group label {
+  display: block; font-size: 11.5px; font-weight: 600;
+  color: var(--text-mid); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px;
+}
+.form-group input, .form-group select {
+  width: 100%; padding: 12px 15px;
+  border: 1.5px solid var(--border-mid); border-radius: var(--r-sm);
+  font-family: var(--ff-sans); font-size: 14px; color: var(--text-dark);
+  background: var(--sky-pale); outline: none; transition: var(--transition); appearance: none;
+}
+.form-group input:focus, .form-group select:focus {
+  border-color: var(--blue); background: var(--white);
+  box-shadow: 0 0 0 3px rgba(30,91,168,0.09);
+}
+.form-group select { cursor: pointer; }
+
+.hipaa-block {
+  display: flex; align-items: flex-start; gap: 9px;
+  background: var(--sky-pale); border: 1px solid var(--border);
+  border-radius: var(--r-sm); padding: 11px 14px;
+  font-size: 11.5px; color: var(--text-muted); margin: 14px 0;
+  line-height: 1.55;
+}
+.hipaa-block svg { width: 14px; height: 14px; stroke: var(--blue); flex-shrink: 0; margin-top: 1px; }
+
+.form-submit {
+  width: 100%; padding: 16px; background: var(--blue); color: var(--white);
+  border: none; border-radius: var(--r-md); font-family: var(--ff-sans);
+  font-size: 15px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer;
+  transition: var(--transition); display: flex; align-items: center; justify-content: center; gap: 9px;
+}
+.form-submit:hover { background: var(--blue-deep); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(30,91,168,0.36); }
+.form-submit svg { width: 15px; height: 15px; }
+
+/* ── LOCAL / MAP SECTION ── */
+.local-section { background: var(--navy); position: relative; overflow: hidden; }
+.local-section::before {
+  content: ''; position: absolute; bottom: -100px; left: -80px;
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(30,91,168,0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+.local-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.local-section .section-eyebrow { color: var(--gold-light); }
+.local-section .section-eyebrow::before { background: var(--gold); }
+.local-section h2 { color: var(--white); margin-bottom: 1rem; }
+.local-section > .container > .local-grid > div > p { color: rgba(255,255,255,0.55); font-size: 0.98rem; margin-bottom: 1.6rem; }
+.neighborhoods {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.6rem;
+}
+.neighborhood-tag {
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--r-pill); padding: 5px 13px;
+  font-size: 12px; color: rgba(255,255,255,0.7); font-weight: 500;
+}
+.parking-note {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: rgba(255,255,255,0.55); font-style: italic;
+}
+.parking-note svg { width: 14px; height: 14px; stroke: var(--gold-light); flex-shrink: 0; }
+
+/* Map placeholder */
+.map-placeholder {
+  background: rgba(255,255,255,0.04); border: 1.5px dashed rgba(255,255,255,0.18);
+  border-radius: var(--r-lg); height: 280px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 30px; position: relative; z-index: 1;
+}
+.map-icon { font-size: 2.4rem; margin-bottom: 12px; }
+.map-placeholder-title { font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.7); margin-bottom: 6px; }
+.map-placeholder-desc { font-size: 12px; color: rgba(255,255,255,0.4); line-height: 1.6; }
+.map-address {
+  margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.06); border-radius: var(--r-sm); padding: 10px 16px;
+}
+.google-rating-strip {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--r-md); padding: 14px 18px; margin-top: 20px;
+}
+.g-logo { font-size: 18px; font-weight: 800; font-family: sans-serif; color: #4285f4; }
+.g-score { font-size: 1.2rem; font-weight: 700; color: var(--white); }
+.g-stars-small { display: flex; gap: 2px; }
+.g-stars-small span { color: #f59e0b; font-size: 12px; }
+.g-count { font-size: 12px; color: rgba(255,255,255,0.45); }
+
+/* Hours block */
+.hours-block {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--r-md); padding: 22px; margin-bottom: 16px;
+}
+.hours-block-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: rgba(255,255,255,0.4); margin-bottom: 14px; }
+.hours-row {
+  display: flex; justify-content: space-between;
+  font-size: 13.5px; margin-bottom: 8px;
+}
+.hours-day { color: rgba(255,255,255,0.65); }
+.hours-time { color: rgba(255,255,255,0.9); font-weight: 500; }
+.hours-closed { color: rgba(255,255,255,0.3); }
+.hours-emergency-note {
+  margin-top: 12px; font-size: 12px; color: var(--gold-light);
+  background: rgba(184,144,58,0.12); border: 1px solid rgba(184,144,58,0.25);
+  border-radius: var(--r-sm); padding: 9px 13px;
+}
+
+/* ── CTA BANNER ── */
+.cta-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue-deep) 55%, var(--blue) 100%);
+  padding: 78px 5%; text-align: center; position: relative; overflow: hidden;
+}
+.cta-banner::before {
+  content: ''; position: absolute; top: -60px; left: 50%;
+  width: 550px; height: 550px;
+  background: radial-gradient(circle, rgba(255,255,255,0.04) 0%, transparent 70%);
+  transform: translateX(-50%); pointer-events: none;
+}
+.cta-banner h2 { color: var(--white); font-size: clamp(1.75rem, 2.8vw, 2.6rem); margin-bottom: 0.9rem; position: relative; }
+.cta-banner p { color: rgba(255,255,255,0.6); font-size: 0.98rem; max-width: 500px; margin: 0 auto 2.2rem; position: relative; }
+.cta-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; position: relative; }
+
+/* ── FOOTER ── */
+footer { background: #060f1e; padding: 64px 5% 28px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+.footer-brand-desc { font-size: 13.5px; color: rgba(255,255,255,0.4); line-height: 1.8; margin: 14px 0 20px; }
+.footer-social { display: flex; gap: 9px; }
+.social-btn {
+  width: 35px; height: 35px; background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; color: rgba(255,255,255,0.45); text-decoration: none; transition: var(--transition);
+}
+.social-btn:hover { background: rgba(255,255,255,0.1); color: var(--white); }
+.footer-col-title {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.35); margin-bottom: 16px;
+}
+.footer-links { list-style: none; display: grid; gap: 9px; }
+.footer-links a {
+  font-size: 13.5px; color: rgba(255,255,255,0.5); text-decoration: none; transition: var(--transition);
+  display: inline-flex; align-items: center; gap: 5px;
+}
+.footer-links a:hover { color: var(--white); }
+.footer-contact-row {
+  display: flex; align-items: flex-start; gap: 9px; font-size: 13px;
+  color: rgba(255,255,255,0.45); margin-bottom: 10px; line-height: 1.55;
+}
+.footer-contact-row svg { width: 13px; height: 13px; stroke: var(--blue-light); margin-top: 2px; flex-shrink: 0; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 11.5px; color: rgba(255,255,255,0.28); flex-wrap: wrap; gap: 12px;
+}
+.footer-bottom a { color: rgba(255,255,255,0.35); text-decoration: none; }
+.footer-bottom a:hover { color: rgba(255,255,255,0.65); }
+.hipaa-footer-badge {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(30,91,168,0.18); border: 1px solid rgba(30,91,168,0.28);
+  border-radius: 6px; padding: 4px 11px; font-size: 10.5px; color: var(--blue-light);
+}
+.footer-bottom-links { display: flex; gap: 18px; }
+
+/* ── STICKY MOBILE CTAs ── */
+.sticky-mobile-bar {
+  display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+  background: var(--white); border-top: 1px solid var(--border);
+  padding: 12px 16px; gap: 10px;
+  box-shadow: 0 -4px 24px rgba(8,21,42,0.1);
+}
+.sticky-mobile-bar a { flex: 1; text-align: center; padding: 13px; border-radius: var(--r-sm); font-family: var(--ff-sans); font-size: 14px; font-weight: 600; text-decoration: none; transition: var(--transition); }
+.sticky-call { background: var(--sky); color: var(--blue); border: 1.5px solid var(--border-mid); }
+.sticky-book { background: var(--blue); color: var(--white); }
+
+/* ── TOAST ── */
+.toast {
+  position: fixed; top: 86px; right: 22px; z-index: 200;
+  background: var(--white); border: 1px solid rgba(26,122,74,0.2);
+  border-left: 4px solid var(--success); border-radius: var(--r-md);
+  padding: 15px 18px; box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; gap: 12px;
+  transform: translateX(240px); opacity: 0;
+  transition: all 0.4s var(--ease); max-width: 310px;
+}
+.toast.show { transform: translateX(0); opacity: 1; }
+.toast-icon { font-size: 18px; }
+.toast-title { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 2px; }
+.toast-msg { font-size: 11.5px; color: var(--text-muted); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; padding: 110px 5% 60px; }
+  .hero-card-wrap { max-width: 460px; }
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .cred-grid { grid-template-columns: 1fr; gap: 40px; }
+  .results-grid { grid-template-columns: repeat(2,1fr); }
+  .reviews-grid { grid-template-columns: repeat(2,1fr); }
+  .pricing-grid { grid-template-columns: 1fr 1fr; }
+  .pricing-card.featured { transform: none; }
+  .local-grid { grid-template-columns: 1fr; gap: 36px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
+}
+@media (max-width: 768px) {
+  section { padding: 70px 5%; }
+  .nav-links, .nav-book { display: none; }
+  .hamburger { display: flex; }
+  .hero { text-align: center; }
+  .hero-credential-strip { justify-content: center; }
+  .hero-actions { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .hero-lead { margin: 0 auto 2rem; }
+  .fb-rating, .fb-shield { display: none; }
+  .proof-inner { flex-direction: column; }
+  .proof-item { border-right: none; border-bottom: 1px solid var(--border); padding: 16px 20px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .results-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .pricing-card.featured { transform: none; }
+  .booking-layout { grid-template-columns: 1fr; }
+  .mobile-call-btn { display: flex; }
+  .local-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom-links { display: none; }
+  .reviews-aggregate { gap: 20px; }
+  .sticky-mobile-bar { display: flex; }
+  body { padding-bottom: 70px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAVIGATION ── -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <div class="logo-icon-bg">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2.5C8.8 2.5 6.2 5.1 6.2 8.3C6.2 10.5 7.3 12.4 9 13.5L7.9 20.8C7.8 21.5 8.4 22 9 22H15C15.6 22 16.2 21.5 16.1 20.8L15 13.5C16.7 12.4 17.8 10.5 17.8 8.3C17.8 5.1 15.2 2.5 12 2.5Z" fill="#1e5ba8"/>
+      </svg>
+    </div>
+    <span class="logo-wordmark">Pearl<em>Crest</em> Dental</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#services" class="nav-link">Services</a></li>
+    <li><a href="#credibility" class="nav-link">About Us</a></li>
+    <li><a href="#results" class="nav-link">Results</a></li>
+    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+    <li><a href="#location" class="nav-link">Location</a></li>
+    <li><a href="#booking" class="nav-book">Schedule Your Visit</a></li>
+  </ul>
+
+  <button class="hamburger" onclick="document.getElementById('mobileNav').classList.toggle('open')" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="document.getElementById('mobileNav').classList.remove('open')" aria-label="Close menu">✕</button>
+  <a class="mobile-nav-item" href="#services" onclick="closeMobileNav()">Services</a>
+  <a class="mobile-nav-item" href="#credibility" onclick="closeMobileNav()">About Us</a>
+  <a class="mobile-nav-item" href="#results" onclick="closeMobileNav()">Results</a>
+  <a class="mobile-nav-item" href="#reviews" onclick="closeMobileNav()">Reviews</a>
+  <a class="mobile-nav-item" href="#location" onclick="closeMobileNav()">Location</a>
+  <a href="#booking" class="btn-primary" style="margin-top:16px; font-size:15px; padding:15px 34px;" onclick="closeMobileNav()">Schedule Your Visit</a>
+  <a href="tel:+15128901234" style="font-size:13px;color:rgba(255,255,255,0.5);text-decoration:none;margin-top:10px;" onclick="closeMobileNav()">(512) 890-1234</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-mesh"></div>
+
+  <div class="hero-content">
+
+    <!-- Credential strip above fold -->
+    <div class="hero-credential-strip">
+      <div class="cred-pill"><span class="cred-dot"></span> Active DDS &amp; DMD Licenses</div>
+      <div class="cred-pill"><span class="cred-dot"></span> ADA Member Practice</div>
+      <div class="cred-pill"><span class="cred-dot"></span> Serving Austin Since 2006</div>
+    </div>
+
+    <div class="hero-emergency">
+      <span class="emergency-dot"></span>
+      Same-day emergency appointments available — call (512) 890-1234
+    </div>
+
+    <h1>
+      Dental Care You Can<br>
+      <span class="accent">Trust &amp; Rely On.</span>
+    </h1>
+
+    <p class="hero-lead">
+      For over 18 years, PearlCrest Dental has served Austin families with honest, thorough dental care. Our board-licensed dentists have performed thousands of successful procedures — from routine cleanings to full smile transformations — right here on South Lamar.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5 2V4M11 2V4M2 7H14"/></svg>
+        Schedule Your Visit
+      </a>
+      <a href="tel:+15128901234" class="btn-outline-white">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 2.8C3 2.4 3.4 2 3.8 2H5.7C5.9 2 6.1 2.1 6.2 2.3L6.9 4.8C7 5 6.9 5.3 6.7 5.4L5.6 6.1C6.3 7.7 7.5 8.9 9.1 9.6L9.8 8.5C9.9 8.3 10.2 8.2 10.4 8.3L12.9 9C13.1 9.1 13.2 9.3 13.2 9.5V11.4C13.2 11.8 12.8 12.2 12.4 12.2C6.5 12 2 7.1 2 1.5"/></svg>
+        Call for Same-Day Care
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="stat-val">18<sup>+</sup></div>
+        <div class="stat-label">Years in Austin</div>
+      </div>
+      <div>
+        <div class="stat-val">4.9<sup>★</sup></div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+      <div>
+        <div class="stat-val">5k<sup>+</sup></div>
+        <div class="stat-label">Procedures Performed</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Visual -->
+  <div class="hero-visual">
+    <div class="hero-card-wrap">
+
+      <!-- Google rating float -->
+      <div class="float-badge fb-rating">
+        <div class="stars-inline">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="fb-score">4.9 / 5.0</div>
+        <div class="fb-source">312 Google Reviews</div>
+      </div>
+
+      <!-- Main photo card -->
+      <div class="hero-photo-card">
+        <div class="photo-placeholder">
+          <div class="photo-placeholder-label">
+            <div class="photo-placeholder-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <div class="photo-dir-title">Photography Direction</div>
+            <div class="photo-dir-desc">"Friendly female dentist in white coat consulting with a relaxed, smiling patient in a bright modern dental operatory. Warm, clinical, welcoming."</div>
+          </div>
+        </div>
+
+        <!-- Doctor ID strip -->
+        <div class="doctor-id-strip">
+          <div class="doc-monogram">SR</div>
+          <div>
+            <div class="doc-name">Dr. Sarah Reynolds, DDS</div>
+            <div class="doc-cred">Lead Cosmetic Dentist · Harvard School of Dental Medicine · 18 yrs</div>
+          </div>
+          <div class="lic-badge">✓ Licensed</div>
+        </div>
+      </div>
+
+      <!-- Slot card -->
+      <div class="slot-card">
+        <div class="slot-header">Next available appointments</div>
+        <div class="slots-row">
+          <div class="slot-btn active" onclick="pickSlot(this)">
+            <div class="slot-day">Today</div>
+            2:00 PM
+          </div>
+          <div class="slot-btn" onclick="pickSlot(this)">
+            <div class="slot-day">Tomorrow</div>
+            10:30 AM
+          </div>
+          <div class="slot-btn" onclick="pickSlot(this)">
+            <div class="slot-day">Thursday</div>
+            9:00 AM
+          </div>
+        </div>
+        <a href="#booking" class="btn-primary" style="width:100%; justify-content:center; border-radius:10px; padding:13px;">
+          Confirm This Appointment →
+        </a>
+      </div>
+
+      <!-- HIPAA float -->
+      <div class="float-badge fb-shield">
+        <div class="shield-icon">🛡️</div>
+        <div class="shield-title">HIPAA Compliant</div>
+        <div class="shield-sub">Your data is always secure</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SAFETY & CREDIBILITY PROOF BAR ── -->
+<div class="proof-bar">
+  <div class="proof-inner">
+    <div class="proof-item reveal">
+      <div class="proof-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+      <div>
+        <div class="proof-title">Hospital-Grade Sterilization</div>
+        <div class="proof-desc">CDC &amp; OSHA certified protocols. Every instrument autoclaved between patients.</div>
+      </div>
+    </div>
+    <div class="proof-item reveal reveal-delay-1">
+      <div class="proof-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      </div>
+      <div>
+        <div class="proof-title">Same-Day Emergency Care</div>
+        <div class="proof-desc">Toothache, cracked tooth, lost filling — we see you today.</div>
+      </div>
+    </div>
+    <div class="proof-item reveal reveal-delay-2">
+      <div class="proof-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <div>
+        <div class="proof-title">Board-Licensed DDS &amp; DMD</div>
+        <div class="proof-desc">All dentists hold active Texas state licenses. ADA member practice.</div>
+      </div>
+    </div>
+    <div class="proof-item reveal reveal-delay-3">
+      <div class="proof-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <div>
+        <div class="proof-title">Major PPO Insurance Accepted</div>
+        <div class="proof-desc">Delta Dental, Cigna, Aetna, MetLife, United HealthCare &amp; more.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── SERVICES ── -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="section-hd">
+      <div class="section-eyebrow">Our Services</div>
+      <h2>Complete Dental Care, Explained Honestly</h2>
+      <p>We believe an informed patient is a comfortable patient. Below you will find clear descriptions of every service we offer, including what to expect and why it matters for your long-term oral health.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- General Dentistry -->
+      <div class="service-card reveal">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3C8.5 3 5.5 6 5.5 9.5C5.5 11.8 6.7 13.8 8.5 15L7 21H17L15.5 15C17.3 13.8 18.5 11.8 18.5 9.5C18.5 6 15.5 3 12 3Z"/></svg>
+        </div>
+        <h3>General Dentistry</h3>
+        <p>Your bi-annual cleaning and exam is the foundation of a healthy mouth. Our hygienists take their time — we never rush a cleaning. Digital X-rays during your exam expose you to 90% less radiation than traditional film while giving us a detailed view of what's happening beneath the surface, catching small issues before they become expensive ones.</p>
+        <p class="service-reassurance">✓ Most insurance plans cover preventive visits at 100% with no out-of-pocket cost.</p>
+        <a href="#booking" class="service-cta">Schedule a Cleaning <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <!-- Cosmetic -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2L14.5 8H21L16 12L18 18L12 14.5L6 18L8 12L3 8H9.5L12 2Z"/></svg>
+        </div>
+        <h3>Cosmetic Dentistry</h3>
+        <p>If something about your smile makes you hesitate before a photo or hold back a laugh, we can help. Our cosmetic consultations are relaxed conversations — no pressure, no upselling. We present realistic options at different price points and let you decide what feels right. Porcelain veneers, bonding, and smile design are all performed in-house by Dr. Reynolds, who completed advanced cosmetic training at the Las Vegas Institute.</p>
+        <p class="service-reassurance">✓ Free cosmetic consultation for new patients. See digital previews before any work begins.</p>
+        <a href="#booking" class="service-cta">Book a Free Consultation <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <!-- Teeth Whitening -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-tag">Most Requested</div>
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </div>
+        <h3>Teeth Whitening</h3>
+        <p>Coffee, tea, and time naturally dull the color of your teeth — that is entirely normal and very treatable. Our in-office Zoom! whitening treatment typically lifts teeth 6–8 shades in a single 90-minute appointment. The procedure is gentle on enamel and performed under clinical supervision. If you prefer a gradual approach, we also offer custom take-home trays with professional-strength gel, designed to fit your exact teeth for even results.</p>
+        <p class="service-reassurance">✓ Comfortable procedure. Sensitivity is minimal and typically resolves within 24 hours.</p>
+        <a href="#booking" class="service-cta">See Whitening Options <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <!-- Dental Implants -->
+      <div class="service-card reveal">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v8M8 6h8M10 10v3a2 2 0 0 0 4 0v-3M8 19h8M9 13h6l1 6H8l1-6Z"/></svg>
+        </div>
+        <h3>Dental Implants</h3>
+        <p>A missing tooth affects your confidence, your bite, and over time, the bone structure beneath it. A dental implant is the only tooth replacement that preserves that bone. Dr. Marcus Chen, our oral surgery specialist, has placed hundreds of implants over 14 years. The titanium post is surgically placed under local anesthesia — most patients are surprised at how little discomfort they experience. The process takes several months from start to finish, but the result is a permanent tooth that functions and looks completely natural.</p>
+        <p class="service-reassurance">✓ Financing available. Many patients pay as little as $99/month with approved credit.</p>
+        <a href="#booking" class="service-cta">Request an Implant Consultation <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <!-- Invisalign -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6c0 0 4-2 9-2s9 2 9 2"/><path d="M3 6v12c0 2 4 3 9 3s9-1 9-3V6"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>
+        </div>
+        <h3>Invisalign® Clear Aligners</h3>
+        <p>Crooked or crowded teeth are one of the most common concerns we hear from adult patients. Many were told as teenagers that braces were the only option. That is no longer true. Dr. Amara Patel is a Platinum-level Invisalign provider — a distinction earned through clinical case volume and outcomes. The aligners are worn 20–22 hours per day, are removable for meals, and are virtually invisible. Most adults complete treatment between 12 and 18 months.</p>
+        <p class="service-reassurance">✓ We use 3D digital scans — no uncomfortable putty impressions required.</p>
+        <a href="#booking" class="service-cta">Book a Free Invisalign Scan <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <!-- Emergency -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h3>Emergency Dental Care</h3>
+        <p>Dental emergencies are frightening and almost always unexpected. Whether it is a severe toothache that woke you at 3 AM, a tooth knocked loose in an accident, a broken crown, or sudden swelling, our team keeps same-day slots reserved specifically for urgent situations. Call us first — we will guide you through what to do while you make your way in and ensure you are seen promptly. We accept most insurance for emergency visits and will submit your claim for you.</p>
+        <p class="service-reassurance">✓ Same-day care available Mon–Sat. Call ahead and we will have a room ready for you.</p>
+        <a href="tel:+15128901234" class="service-cta">Call for Same-Day Care <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SAFETY & CREDIBILITY ── -->
+<section class="credibility-section" id="credibility">
+  <div class="container">
+    <div class="cred-grid">
+      <div>
+        <div class="section-eyebrow" style="color:var(--gold-light);--gold:var(--gold-light);">Why Patients Trust Us</div>
+        <h2 style="color:var(--white); margin-bottom:1rem;">18 Years of Consistent, Accountable Care</h2>
+        <p style="color:rgba(255,255,255,0.55); margin-bottom:2.4rem; font-size:0.98rem; line-height:1.85;">
+          PearlCrest Dental opened its doors in Austin in 2006. Since then, we have performed thousands of successful procedures and grown almost entirely through patient referrals — which we believe is the most honest measure of a practice's quality. Our clinical standards have never wavered.
+        </p>
+        <div class="cred-features">
+          <div class="cred-feature reveal">
+            <div class="cred-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h4>CDC &amp; OSHA Certified Sterilization</h4>
+              <p>Every instrument is individually pouched and autoclaved to hospital-grade standards between each patient, without exception. Our sterilization logs are maintained and available for inspection at any time.</p>
+            </div>
+          </div>
+          <div class="cred-feature reveal reveal-delay-1">
+            <div class="cred-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+            </div>
+            <div>
+              <h4>Advanced Digital Imaging — 90% Less Radiation</h4>
+              <p>Our digital X-ray and CBCT cone beam systems deliver precise, detailed imaging while exposing patients to significantly less radiation than traditional film. We only take X-rays when clinically necessary.</p>
+            </div>
+          </div>
+          <div class="cred-feature reveal reveal-delay-2">
+            <div class="cred-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div>
+              <h4>Dental Anxiety Is Real. We Take It Seriously.</h4>
+              <p>Roughly one in four adults avoids the dentist due to anxiety. Every member of our team receives specific training in anxiety-aware communication. Sedation options are available for patients who need them — ask us about nitrous oxide or oral conscious sedation during your visit.</p>
+            </div>
+          </div>
+          <div class="cred-feature reveal reveal-delay-3">
+            <div class="cred-feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <div>
+              <h4>Transparent Treatment Plans — No Surprises</h4>
+              <p>Before any procedure begins, you receive a written treatment plan with itemized costs and insurance estimates. We will never proceed with work you have not explicitly approved and we do not recommend procedures that are not clinically necessary.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cred-right reveal">
+        <div class="cred-stat-card">
+          <div class="cred-stat-num">5,000<sup>+</sup></div>
+          <div class="cred-stat-label">Successful procedures performed since 2006</div>
+        </div>
+        <div class="cred-badges-row">
+          <div class="cred-stat-card">
+            <div class="cred-stat-num" style="font-size:2.4rem;">4.9</div>
+            <div class="cred-stat-label">Avg. Google Rating</div>
+          </div>
+          <div class="cred-stat-card">
+            <div class="cred-stat-num" style="font-size:2.4rem;">18</div>
+            <div class="cred-stat-label">Years in Austin</div>
+          </div>
+        </div>
+        <div class="cred-badges-row">
+          <div class="cred-badge">
+            <div class="badge-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="badge-text">ADA Member</div>
+              <div class="badge-sub">American Dental Association</div>
+            </div>
+          </div>
+          <div class="cred-badge">
+            <div class="badge-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 10v6M2 10l10-5 10 5M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <div class="badge-text">DDS / DMD</div>
+              <div class="badge-sub">Active Licensed Dentists</div>
+            </div>
+          </div>
+        </div>
+        <div class="cred-badges-row">
+          <div class="cred-badge">
+            <div class="badge-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <div>
+              <div class="badge-text">HIPAA Compliant</div>
+              <div class="badge-sub">Patient Data Protected</div>
+            </div>
+          </div>
+          <div class="cred-badge">
+            <div class="badge-icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2L15 8.5H22L16.5 12.5L18.5 19L12 15.5L5.5 19L7.5 12.5L2 8.5H9L12 2Z"/></svg>
+            </div>
+            <div>
+              <div class="badge-text">Best of Austin</div>
+              <div class="badge-sub">2022, 2023, 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PATIENT RESULTS ── -->
+<section class="results-section" id="results">
+  <div class="container">
+    <div class="section-hd center reveal">
+      <div class="section-eyebrow">Patient Results</div>
+      <h2>Real Patients. Real Outcomes.</h2>
+      <p>Every transformation shown here was completed at PearlCrest Dental by a member of our clinical team. Results shown are representative of outcomes achievable with proper candidacy — your dentist will assess your specific situation during consultation.</p>
+    </div>
+
+    <div class="results-grid">
+      <div class="ba-card reveal">
+        <div class="ba-visual">
+          <div class="ba-before-pane">
+            <div class="ba-pin">Before</div>
+            <!-- Photo direction: Close-up of smile with slightly stained, uneven front teeth prior to veneer treatment -->
+          </div>
+          <div class="ba-after-pane">
+            <div class="ba-pin">After</div>
+            <!-- Photo direction: Same patient, close-up bright even smile after 8 porcelain veneers -->
+          </div>
+          <div class="ba-divider-line"></div>
+        </div>
+        <div class="ba-info-row">
+          <div class="ba-treatment">Porcelain Veneers — 8 Upper Teeth</div>
+          <div class="ba-meta">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5V8L10 10"/></svg>
+            2 visits · 14 days total · Dr. Reynolds
+          </div>
+        </div>
+      </div>
+
+      <div class="ba-card reveal reveal-delay-1">
+        <div class="ba-visual">
+          <div class="ba-before-pane" style="background:linear-gradient(135deg,#ede4d0,#dcd0b0);">
+            <div class="ba-pin">Before</div>
+          </div>
+          <div class="ba-after-pane" style="background:linear-gradient(135deg,#daeaf8,#c2dcf4);">
+            <div class="ba-pin">After</div>
+          </div>
+          <div class="ba-divider-line"></div>
+        </div>
+        <div class="ba-info-row">
+          <div class="ba-treatment">In-Office Zoom! Whitening</div>
+          <div class="ba-meta">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5V8L10 10"/></svg>
+            1 visit · 90 minutes · 7 shades brighter
+          </div>
+        </div>
+      </div>
+
+      <div class="ba-card reveal reveal-delay-2">
+        <div class="ba-visual">
+          <div class="ba-before-pane" style="background:linear-gradient(135deg,#e8ddd0,#d8ccbc);">
+            <div class="ba-pin">Before</div>
+          </div>
+          <div class="ba-after-pane" style="background:linear-gradient(135deg,#e0edf8,#c8dff4);">
+            <div class="ba-pin">After</div>
+          </div>
+          <div class="ba-divider-line"></div>
+        </div>
+        <div class="ba-info-row">
+          <div class="ba-treatment">Invisalign® — Full Upper &amp; Lower Arch</div>
+          <div class="ba-meta">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5V8L10 10"/></svg>
+            16 months · Dr. Patel, Platinum Provider
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:40px;">
+      <a href="#booking" class="btn-ghost">Book a Free Consultation to See What's Possible for Your Smile</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials-section" id="reviews">
+  <div class="container">
+    <div class="section-hd center reveal">
+      <div class="section-eyebrow">Patient Testimonials</div>
+      <h2>Heard Directly from Our Patients</h2>
+      <p>We let our patients speak for themselves. These are unedited, verified reviews from real PearlCrest patients in Austin and surrounding communities.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-quotemark">"</div>
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p class="review-text">
+          I avoided the dentist for almost twelve years because of a traumatic childhood experience. A friend referred me to Dr. Reynolds and I cannot express enough how different this felt. She explained every step before doing anything, checked in with me throughout, and never made me feel judged for the time I had spent away. I had four cavities filled and two cleanings over the past year and I actually look forward to my appointments now. That is something I never thought I would say.
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-mono" style="background:linear-gradient(135deg,#c05a28,#7a3010);">JM</div>
+          <div>
+            <div class="reviewer-name">Jessica M.</div>
+            <div class="reviewer-detail">South Austin · General Dentistry &amp; Fillings · Patient since 2023</div>
+          </div>
+          <div class="review-platform-label">Google</div>
+        </div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-quotemark">"</div>
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p class="review-text">
+          My wife and I moved our entire family — five people ranging from ages six to sixty-two — to PearlCrest about two years ago after our previous dentist retired. Finding a practice that genuinely works well for both young children and older adults is harder than it sounds. Dr. Wu is wonderful with our kids, and Drs. Reynolds and Chen take care of my wife and me. The office is spotless, the staff knows everyone by name, and billing through our Delta Dental plan has been completely transparent every time.
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-mono" style="background:linear-gradient(135deg,#1c508a,#0c2e5a);">RT</div>
+          <div>
+            <div class="reviewer-name">Robert T.</div>
+            <div class="reviewer-detail">Cedar Park, TX · Family of 5 · Patient since 2022</div>
+          </div>
+          <div class="review-platform-label">Yelp</div>
+        </div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-quotemark">"</div>
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p class="review-text">
+          I cracked a molar on a Saturday afternoon and was in serious pain. I called the main number expecting to leave a voicemail, and someone actually answered. They got me in that same day, assessed the tooth, and placed a temporary crown within two hours of my call. The next week they completed the permanent crown and the whole process was smooth and far less stressful than I anticipated. My Cigna plan covered most of it and the team handled all the paperwork. I have since referred three coworkers here.
+        </p>
+        <div class="reviewer">
+          <div class="reviewer-mono" style="background:linear-gradient(135deg,#1a6e40,#0a3e20);">LK</div>
+          <div>
+            <div class="reviewer-name">Lauren K.</div>
+            <div class="reviewer-detail">Round Rock, TX · Emergency Crown · Patient since 2023</div>
+          </div>
+          <div class="review-platform-label">Google</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aggregate ratings -->
+    <div class="reviews-aggregate reveal">
+      <div class="aggregate-item">
+        <span class="aggregate-platform" style="color:#4285f4; background:#f0f4ff; padding:4px 8px; border-radius:5px;">G</span>
+        <div>
+          <div class="aggregate-score">4.9 / 5.0</div>
+          <div>312 Google Reviews</div>
+        </div>
+      </div>
+      <div style="font-size:22px; color:var(--border-mid);">·</div>
+      <div class="aggregate-item">
+        <span class="aggregate-platform" style="color:#d32323; background:#fff0f0; padding:4px 8px; border-radius:5px;">Y</span>
+        <div>
+          <div class="aggregate-score">4.8 / 5.0</div>
+          <div>248 Yelp Reviews</div>
+        </div>
+      </div>
+      <div style="font-size:22px; color:var(--border-mid);">·</div>
+      <div class="aggregate-item">
+        <span class="aggregate-platform" style="color:var(--blue); background:var(--sky); padding:4px 9px; border-radius:5px; font-size:12px;">HG</span>
+        <div>
+          <div class="aggregate-score">5.0 / 5.0</div>
+          <div>174 Healthgrades Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── INSURANCE ── -->
+<section class="insurance-section" id="insurance">
+  <div class="container">
+    <div class="insurance-inner reveal">
+      <div class="section-eyebrow" style="justify-content:center;">Insurance &amp; Payment</div>
+      <h2>We Work With Your Insurance</h2>
+      <p>We are in-network with most major PPO plans and will submit all claims on your behalf. Our front desk team is experienced in benefit verification and will give you a clear cost estimate before your appointment.</p>
+      <div class="insurance-logos-row">
+        <div class="ins-logo">Delta Dental</div>
+        <div class="ins-logo">Cigna</div>
+        <div class="ins-logo">Aetna</div>
+        <div class="ins-logo">MetLife</div>
+        <div class="ins-logo">United HealthCare</div>
+        <div class="ins-logo">Humana</div>
+        <div class="ins-logo">Guardian</div>
+        <div class="ins-logo">Anthem</div>
+      </div>
+      <div class="insurance-verify">
+        <strong>Not sure if we accept your plan?</strong> Call us at <a href="tel:+15128901234">(512) 890-1234</a> and we will verify your benefits at no cost — usually within 10 minutes while you are on the phone.<br>We also offer flexible in-house financing and 0% interest payment plans through CareCredit for procedures not fully covered by insurance.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRANSPARENT PRICING ── -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-hd center reveal">
+      <div class="section-eyebrow">Transparent Pricing</div>
+      <h2>Understand the Cost Before You Commit</h2>
+      <p>All prices shown are starting estimates for new patients without insurance. Actual costs depend on your individual needs and insurance coverage. We provide a detailed written estimate at every consultation.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card reveal">
+        <div class="pricing-service">Cleaning &amp; Exam</div>
+        <div class="pricing-from">New patient, starting from</div>
+        <div class="pricing-amount"><span>$</span>89</div>
+        <div class="pricing-note">Includes full exam, digital X-rays, and professional cleaning. Covered at 100% by most PPO plans with no out-of-pocket cost.</div>
+        <a href="#booking" class="pricing-cta">Schedule a Cleaning <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <div class="pricing-card featured reveal reveal-delay-1">
+        <div class="pricing-service">Cosmetic Consultation</div>
+        <div class="pricing-from">For new patients</div>
+        <div class="pricing-amount"><span></span>Free</div>
+        <div class="pricing-note">Includes a full cosmetic assessment, digital smile preview, and a clear treatment plan with pricing options — no obligation to proceed.</div>
+        <a href="#booking" class="pricing-cta">Book a Free Consultation <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-2">
+        <div class="pricing-service">Dental Implant</div>
+        <div class="pricing-from">Full implant, starting from</div>
+        <div class="pricing-amount"><span>$</span>1,800</div>
+        <div class="pricing-note">Titanium post, abutment, and porcelain crown. Financing as low as $99/month with approved credit through CareCredit.</div>
+        <a href="#booking" class="pricing-cta">Request a Consultation <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H11M8 4L11 7L8 10"/></svg></a>
+      </div>
+    </div>
+
+    <p class="pricing-disclaimer">All treatment fees are determined after a clinical examination and X-rays. Prices above are starting estimates only. Insurance estimates are provided at no charge prior to any treatment. We do not recommend any procedure that is not clinically necessary.</p>
+  </div>
+</section>
+
+<!-- ── BOOKING ── -->
+<section class="booking-section" id="booking">
+  <div class="container">
+    <div class="booking-layout">
+      <!-- Left info column -->
+      <div class="reveal">
+        <div class="booking-urgency">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Same-day emergency appointments are available
+        </div>
+        <div class="section-eyebrow">Book an Appointment</div>
+        <h2 style="color:var(--navy);">We Are Ready to See You</h2>
+        <p>Fill out the short form and our front desk will confirm your appointment within two business hours. If you need to be seen today, please call us directly — we keep same-day slots reserved.</p>
+
+        <!-- Mobile click-to-call -->
+        <a href="tel:+15128901234" class="mobile-call-btn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 2.8C3 2.4 3.4 2 3.8 2H5.7C5.9 2 6.1 2.1 6.2 2.3L6.9 4.8C7 5 6.9 5.3 6.7 5.4L5.6 6.1C6.3 7.7 7.5 8.9 9.1 9.6L9.8 8.5C9.9 8.3 10.2 8.2 10.4 8.3L12.9 9C13.1 9.1 13.2 9.3 13.2 9.5V11.4C13.2 11.8 12.8 12.2 12.4 12.2C6.5 12 2 7.1 2 1.5"/></svg>
+          Call (512) 890-1234 for Same-Day Care
+        </a>
+
+        <div class="booking-perks">
+          <div class="booking-perk">
+            <div class="perk-check-circle"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 6L5 9L10 3"/></svg></div>
+            Free consultation for new patients — no obligation
+          </div>
+          <div class="booking-perk">
+            <div class="perk-check-circle"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 6L5 9L10 3"/></svg></div>
+            Digital intake forms sent to your phone — no clipboard on arrival
+          </div>
+          <div class="booking-perk">
+            <div class="perk-check-circle"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 6L5 9L10 3"/></svg></div>
+            We verify your insurance and provide cost estimates in advance
+          </div>
+          <div class="booking-perk">
+            <div class="perk-check-circle"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 6L5 9L10 3"/></svg></div>
+            Evening and Saturday appointments available
+          </div>
+          <div class="booking-perk">
+            <div class="perk-check-circle"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 6L5 9L10 3"/></svg></div>
+            Anxiety-friendly environment — sedation options available on request
+          </div>
+        </div>
+
+        <div class="location-block" style="margin-top:1.8rem;">
+          <div class="location-block-title">Clinic Location &amp; Hours</div>
+          <div class="location-row">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 1C5.24 1 3 3.24 3 6C3 9.5 8 15 8 15C8 15 13 9.5 13 6C13 3.24 10.76 1 8 1Z"/><circle cx="8" cy="6" r="2"/></svg>
+            <span>2847 South Lamar Blvd, Suite 300, Austin, TX 78704<br><span style="font-size:12px;color:var(--text-muted);">Conveniently located near South Congress and the 290 corridor. Free parking available in our dedicated lot.</span></span>
+          </div>
+          <div class="hours-grid">
+            <span class="day">Mon – Fri</span><span>8:00 AM – 6:00 PM</span>
+            <span class="day">Saturday</span><span>9:00 AM – 3:00 PM</span>
+            <span class="day">Sunday</span><span style="color:var(--text-muted);">By appointment for emergencies</span>
+          </div>
+          <div class="location-row" style="margin-top:8px;">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 2.8C3 2.4 3.4 2 3.8 2H5.7C5.9 2 6.1 2.1 6.2 2.3L6.9 4.8C7 5 6.9 5.3 6.7 5.4L5.6 6.1C6.3 7.7 7.5 8.9 9.1 9.6L9.8 8.5C9.9 8.3 10.2 8.2 10.4 8.3L12.9 9C13.1 9.1 13.2 9.3 13.2 9.5V11.4C13.2 11.8 12.8 12.2 12.4 12.2"/></svg>
+            <a href="tel:+15128901234" style="color:var(--blue);font-weight:600;text-decoration:none;">(512) 890-1234</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-delay-2">
+        <div class="form-card">
+          <div class="form-card-title">Request Your Appointment</div>
+          <div class="form-card-sub">Three fields. Under 60 seconds. We will handle the rest.</div>
+
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="e.g. Sarah Johnson" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="(512) 000-0000" autocomplete="tel">
+          </div>
+
+          <div class="form-group">
+            <label>What can we help you with?</label>
+            <select>
+              <option value="">Select a service or concern…</option>
+              <option>General Checkup &amp; Cleaning</option>
+              <option>Teeth Whitening</option>
+              <option>Dental Implant Consultation</option>
+              <option>Invisalign® Free Scan</option>
+              <option>Cosmetic / Veneer Consultation (Free)</option>
+              <option>Emergency — I Need to Be Seen Today</option>
+              <option>Crown, Bridge, or Restoration</option>
+              <option>I'm Not Sure — Just Schedule a Consult</option>
+            </select>
+          </div>
+
+          <div class="hipaa-block">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 2L2 5V9C2 12.3 4.7 15.3 8 16C11.3 15.3 14 12.3 14 9V5L8 2Z"/><path d="M6 8L7.5 9.5L10 7"/></svg>
+            <span>Your information is encrypted and HIPAA-protected. We will never sell, share, or disclose your personal health information to any third party without your explicit written consent.</span>
+          </div>
+
+          <button class="form-submit" onclick="handleSubmit()">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5 2V4M11 2V4M2 7H14"/></svg>
+            Schedule Your Visit
+          </button>
+
+          <p style="font-size:11.5px;color:var(--text-muted);text-align:center;margin-top:13px;line-height:1.6;">
+            Or call us directly: <a href="tel:+15128901234" style="color:var(--blue);font-weight:600;text-decoration:none;">(512) 890-1234</a><br>
+            We confirm appointments within 2 business hours.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── LOCAL / LOCATION ── -->
+<section class="local-section" id="location">
+  <div class="container">
+    <div class="local-grid">
+      <div>
+        <div class="section-eyebrow">Serving Greater Austin</div>
+        <h2>Your Neighborhood Dental Office</h2>
+        <p style="color:rgba(255,255,255,0.55); margin-bottom:1.5rem; line-height:1.85;">
+          PearlCrest Dental is centrally located on South Lamar Boulevard, making us easily accessible from across Austin and the surrounding communities. We have proudly cared for patients from the following neighborhoods and cities for over 18 years.
+        </p>
+        <div class="neighborhoods">
+          <span class="neighborhood-tag">South Congress</span>
+          <span class="neighborhood-tag">South Lamar</span>
+          <span class="neighborhood-tag">Travis Heights</span>
+          <span class="neighborhood-tag">Bouldin Creek</span>
+          <span class="neighborhood-tag">78704</span>
+          <span class="neighborhood-tag">Downtown Austin</span>
+          <span class="neighborhood-tag">East Austin</span>
+          <span class="neighborhood-tag">Barton Hills</span>
+          <span class="neighborhood-tag">Cedar Park</span>
+          <span class="neighborhood-tag">Round Rock</span>
+          <span class="neighborhood-tag">Kyle</span>
+          <span class="neighborhood-tag">Buda</span>
+        </div>
+        <div class="parking-note">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M6 5h3a2 2 0 0 1 0 4H6V5zM6 9v3"/></svg>
+          Free parking available in our dedicated patient lot. Accessible entrance on Lamar Blvd side.
+        </div>
+
+        <!-- Hours block -->
+        <div class="hours-block" style="margin-top:1.6rem;">
+          <div class="hours-block-title">Office Hours</div>
+          <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">8:00 AM – 6:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">8:00 AM – 6:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">8:00 AM – 6:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">8:00 AM – 6:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">8:00 AM – 5:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00 AM – 3:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-closed">Emergency appointments only</span></div>
+          <div class="hours-emergency-note">For after-hours dental emergencies, call (512) 890-1234 — our answering service connects you to an on-call clinician.</div>
+        </div>
+      </div>
+
+      <!-- Map + Google rating -->
+      <div>
+        <div class="map-placeholder">
+          <div class="map-icon">📍</div>
+          <div class="map-placeholder-title">Google Maps Embed</div>
+          <div class="map-placeholder-desc">Replace this container with an embedded Google Map iframe centered on 2847 S. Lamar Blvd, Austin TX 78704</div>
+          <div class="map-address">2847 South Lamar Blvd, Suite 300<br>Austin, TX 78704</div>
+        </div>
+
+        <div class="google-rating-strip">
+          <div class="g-logo">G</div>
+          <div>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div class="g-score">4.9</div>
+              <div class="g-stars-small"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+            </div>
+            <div class="g-count">312 reviews on Google Maps</div>
+          </div>
+          <a href="#" style="margin-left:auto;font-size:12px;color:var(--blue-light);font-weight:600;text-decoration:none;">View on Google →</a>
+        </div>
+
+        <div style="margin-top:18px; display:grid; gap:10px;">
+          <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:var(--r-md);padding:16px;">
+            <div style="font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.35);margin-bottom:10px;">Contact</div>
+            <div style="font-size:14px;color:rgba(255,255,255,0.65);line-height:1.9;">
+              <div><a href="tel:+15128901234" style="color:var(--blue-light);font-weight:600;text-decoration:none;">(512) 890-1234</a></div>
+              <div><a href="mailto:hello@pearlcrestdental.com" style="color:rgba(255,255,255,0.55);text-decoration:none;">hello@pearlcrestdental.com</a></div>
+              <div style="font-size:12.5px;color:rgba(255,255,255,0.4);margin-top:4px;">Near South Congress &amp; the 290 corridor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<div class="cta-banner">
+  <h2>Your Oral Health Is Worth a Single Phone Call.</h2>
+  <p>Most dental issues are completely preventable. Whether it has been one year or ten years since your last visit, our team will meet you where you are — without judgment.</p>
+  <div class="cta-actions">
+    <a href="#booking" class="btn-primary" style="font-size:15px; padding:16px 34px;">
+      Schedule Your Visit
+    </a>
+    <a href="tel:+15128901234" class="btn-outline-white" style="font-size:14px; padding:15px 28px;">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" width="14" height="14"><path d="M3 2.8C3 2.4 3.4 2 3.8 2H5.7C5.9 2 6.1 2.1 6.2 2.3L6.9 4.8C7 5 6.9 5.3 6.7 5.4L5.6 6.1C6.3 7.7 7.5 8.9 9.1 9.6L9.8 8.5C9.9 8.3 10.2 8.2 10.4 8.3L12.9 9C13.1 9.1 13.2 9.3 13.2 9.5V11.4C13.2 11.8 12.8 12.2 12.4 12.2"/></svg>
+      Call (512) 890-1234
+    </a>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="logo" style="text-decoration:none;">
+          <div class="logo-icon-bg" style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5C8.8 2.5 6.2 5.1 6.2 8.3C6.2 10.5 7.3 12.4 9 13.5L7.9 20.8C7.8 21.5 8.4 22 9 22H15C15.6 22 16.2 21.5 16.1 20.8L15 13.5C16.7 12.4 17.8 10.5 17.8 8.3C17.8 5.1 15.2 2.5 12 2.5Z" fill="#3474c0"/></svg>
+          </div>
+          <span class="logo-wordmark" style="color:white;">Pearl<em>Crest</em> Dental</span>
+        </a>
+        <p class="footer-brand-desc">Serving Austin families with honest, thorough dental care since 2006. Board-licensed DDS &amp; DMD dentists. ADA member practice. HIPAA compliant.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="#" aria-label="Facebook">f</a>
+          <a class="social-btn" href="#" aria-label="Instagram">ig</a>
+          <a class="social-btn" href="#" aria-label="Google">G</a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">General Dentistry</a></li>
+          <li><a href="#services">Cosmetic Dentistry</a></li>
+          <li><a href="#services">Teeth Whitening</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Invisalign®</a></li>
+          <li><a href="#services">Emergency Dental Care</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Practice</div>
+        <ul class="footer-links">
+          <li><a href="#credibility">About PearlCrest</a></li>
+          <li><a href="#results">Before &amp; After</a></li>
+          <li><a href="#reviews">Patient Reviews</a></li>
+          <li><a href="#insurance">Insurance Accepted</a></li>
+          <li><a href="#pricing">Pricing &amp; Financing</a></li>
+          <li><a href="#booking">Book an Appointment</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Contact &amp; Location</div>
+        <div class="footer-contact-row">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1C5.24 1 3 3.24 3 6C3 9.5 8 15 8 15C8 15 13 9.5 13 6C13 3.24 10.76 1 8 1Z"/><circle cx="8" cy="6" r="2"/></svg>
+          2847 S. Lamar Blvd, Suite 300<br>Austin, TX 78704
+        </div>
+        <div class="footer-contact-row">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 2.8C3 2.4 3.4 2 3.8 2H5.7C5.9 2 6.1 2.1 6.2 2.3L6.9 4.8C7 5 6.9 5.3 6.7 5.4L5.6 6.1C6.3 7.7 7.5 8.9 9.1 9.6L9.8 8.5C9.9 8.3 10.2 8.2 10.4 8.3L12.9 9C13.1 9.1 13.2 9.3 13.2 9.5V11.4C13.2 11.8 12.8 12.2 12.4 12.2"/></svg>
+          <a href="tel:+15128901234" style="color:rgba(255,255,255,0.55);text-decoration:none;">(512) 890-1234</a>
+        </div>
+        <div class="footer-contact-row">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="3" width="12" height="10" rx="2"/><path d="M2 5L8 9L14 5"/></svg>
+          <a href="mailto:hello@pearlcrestdental.com" style="color:rgba(255,255,255,0.55);text-decoration:none;">hello@pearlcrestdental.com</a>
+        </div>
+        <div class="footer-contact-row">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5V8L10 10"/></svg>
+          Mon–Fri 8AM–6PM · Sat 9AM–3PM
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2024 PearlCrest Dental, PLLC · Texas Dental License #TX-48291 · All rights reserved.</div>
+      <div class="hipaa-footer-badge">🛡️ HIPAA Compliant Practice</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── MOBILE STICKY BAR ── -->
+<div class="sticky-mobile-bar">
+  <a href="tel:+15128901234" class="sticky-call">📞 Call Now</a>
+  <a href="#booking" class="sticky-book">Schedule Your Visit</a>
+</div>
+
+<!-- ── TOAST ── -->
+<div class="toast" id="toast">
+  <div class="toast-icon">✅</div>
+  <div>
+    <div class="toast-title">Request Received</div>
+    <div class="toast-msg">We'll confirm your appointment within 2 hours. Check your phone.</div>
+  </div>
+</div>
+
+<script>
+// Nav scroll behavior
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 55);
+}, { passive: true });
+
+// Mobile nav
+function closeMobileNav() {
+  document.getElementById('mobileNav').classList.remove('open');
+}
+
+// Scroll reveals
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Slot selection
+function pickSlot(el) {
+  document.querySelectorAll('.slot-btn').forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// Form submit
+function handleSubmit() {
+  const toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 4500);
+}
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', e => {
+    const href = link.getAttribute('href');
+    if (href === '#') return;
+    const target = document.querySelector(href);
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+</script>
+</body>
+</html>
